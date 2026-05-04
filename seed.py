@@ -1,8 +1,10 @@
+# У seed.py
 import asyncio
 from app.db.session import SessionLocal
+from app.db.base import Base # Це важливо!
 from app.models.user import User
-from app.models.category import Category
 from app.models.post import Post
+from app.models.category import Category
 from app.crud.crud_user import get_password_hash
 
 async def seed_data():
