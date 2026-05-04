@@ -1,0 +1,12 @@
+Lab 2 Commands to run:
+
+1. Launch the docker containers in detached mode:
+   docker compose up -d --build
+
+2. Take a screenshot of the running containers:
+   docker ps
+
+3. Execute command to list installed pip packages inside the container:
+   docker exec -it fastapi_app pip list
+
+Make sure to take screenshots of the output of the two commands above for your lab report!
