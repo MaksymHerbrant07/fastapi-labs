@@ -1,0 +1,5 @@
+commit 8a65b44f2628f337aa240fbcc1eadd9501849e35
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:24:01 2026 +0300
+
+    Initial commit of application structure

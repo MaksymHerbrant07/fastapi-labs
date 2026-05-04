@@ -1,0 +1,30 @@
+Lab 3 Instructions for Postman:
+
+1. Launch your FastAPI app using docker-compose (if not running):
+   docker compose up -d
+
+2. Open Postman and perform the following requests to capture screenshots for the Lab:
+
+   - **CREATE USER**: 
+     - Method: POST
+     - URL: http://localhost:8000/api/v1/users/
+     - Body (JSON): {"email": "test@example.com", "full_name": "Test User", "password": "password123"}
+   
+   - **READ USERS**:
+     - Method: GET
+     - URL: http://localhost:8000/api/v1/users/
+
+   - **READ SINGLE USER**:
+     - Method: GET
+     - URL: http://localhost:8000/api/v1/users/1
+
+   - **UPDATE USER**:
+     - Method: PUT
+     - URL: http://localhost:8000/api/v1/users/1
+     - Body (JSON): {"email": "updated@example.com", "full_name": "Updated User"}
+
+   - **DELETE USER**:
+     - Method: DELETE
+     - URL: http://localhost:8000/api/v1/users/1
+
+Capture screenshots for these 5 requests showing both the input parameters and the response body.

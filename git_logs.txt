@@ -1,0 +1,41 @@
+commit 27047f495b02e4975d7704b860843c61795eeb78
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Tue May 5 01:31:16 2026 +0300
+
+    Labs 1-5: Base FastAPI project with DB, Alembic, CRUD and JWT
+
+commit 449f30c9076a8d43563c0dc2e994f2e7b6edf724
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:35:59 2026 +0300
+
+    Add Lab 4 and 5 logic: Postgres, Alembic, Auth
+
+commit a0a1ee04a61a086eefc28b2d1cf99f0848eeba9e
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:26:01 2026 +0300
+
+    Add Lab 3 files
+
+commit f8c6f8609b94d36effe1e7d8578e21f9494d8290
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:25:10 2026 +0300
+
+    Add Docker configs for Lab 2
+
+commit 88fbedda1f330e65d13cd418396011a30a4e27a7
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:24:43 2026 +0300
+
+    Fix gitignore and track poetry.lock
+
+commit e8995f1c2c51743fc7e7e1b6f8a8c0ea53cb3e5f
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:24:01 2026 +0300
+
+    Add git log to dev branch
+
+commit 8a65b44f2628f337aa240fbcc1eadd9501849e35
+Author: Максим <maksimgerbrant@gmail.com>
+Date:   Mon May 4 23:24:01 2026 +0300
+
+    Initial commit of application structure

@@ -1,0 +1,4 @@
+1. Запуск контейнерів: docker compose up -d --build
+2. Міграції: docker exec -it fastapi_app poetry run alembic upgrade head
+3. Наповнення БД: docker exec -it fastapi_app poetry run python seed.py
+4. Перегляд бібліотек: docker exec -it fastapi_app poetry show
